@@ -1,9 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"addpersonalurls-desc": "ذاتی URLs وچ کجھ شے رلاؤ",
+	"addpersonalurls-preload": "ایہ کہیں ٻئے وکی صفحے وانگوں کم کریندے؛ خاص طور تے، ٻئے ورتن آلے اینکوں ݙیکھ یا سودھ سڳدن۔",
 	"addpersonalurls-userpages": "میݙے ورقے",
-	"addpersonalurls-home": "گھر"
+	"addpersonalurls-home": "گھر",
+	"addpersonalurls-home-preload": "تساں ایہ صفحہ اپݨے ذاتی گھر صفحے دے طور تے ورت سڳدے وے۔",
+	"addpersonalurls-favorites": "پسندیدہ",
+	"addpersonalurls-favorites-preload": "تساں ایہ صفحہ اپݨے پسندیدہ ذخیرہ کرݨ کیتے ورت سڳدے وے۔",
+	"addpersonalurls-sandbox": "سینڈ باکس",
+	"addpersonalurls-sandbox-preload": "تساں ایہ صفحہ وکی کوڈ آزماوݨ کیتے ورت سڳدے وے۔",
+	"addpersonalurls-notes": "نوٹ",
+	"addpersonalurls-notes-preload": "تساں ایہ صفحہ اپݨے ذاتی نوٹاں کیتے ورت سڳدے وے۔"
 }
